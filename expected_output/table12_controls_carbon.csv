@@ -1,0 +1,7 @@
+check,estimate,p,months
+ESG: high minus low after controls,-2.9,0.29,93
+E: high minus low after controls,0.4,0.9,93
+S: high minus low after controls,-1.6,0.63,93
+G: high minus low after controls,-3.8,0.29,93
+"Low minus high carbon intensity, before adjustment",-0.3,0.95,93
+"Low minus high carbon intensity, after adjustment",3.6,0.27,93

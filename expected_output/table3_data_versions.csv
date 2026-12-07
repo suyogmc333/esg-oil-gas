@@ -1,0 +1,5 @@
+version,ESG_gap,ESG_p,ESG_months,G_gap,G_p,G_months,ESG_other_half,G_other_half
+Published monthly (what investors saw),-3.3,0.346,93,-9.1,0.006,93,,
+"Recalculated, same fiscal year and same months",-2.8,0.517,93,-5.5,0.141,93,9%,11%
+"Recalculated, fiscal year = calendar year - 1",1.4,0.672,84,-0.8,0.826,84,14%,16%
+"Recalculated, fiscal year = calendar year (look-ahead)",-2.8,0.453,72,-7.7,0.07,72,16%,18%

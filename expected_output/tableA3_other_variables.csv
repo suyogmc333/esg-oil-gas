@@ -1,0 +1,20 @@
+panel,variable,frequency,sample,obs,mean,sd,ar1_within,median_company_ar1
+A. LSEG scores,LSEG ESG Score (0-100),Fiscal year,FY2015-2025,319,63.627,16.032,0.743,0.612
+A. LSEG scores,LSEG E pillar,Fiscal year,FY2015-2025,319,57.094,20.07,0.751,0.673
+A. LSEG scores,LSEG S pillar,Fiscal year,FY2015-2025,319,64.834,20.365,0.727,0.642
+A. LSEG scores,LSEG G pillar,Fiscal year,FY2015-2025,319,71.056,15.889,0.509,0.474
+A. LSEG scores,LSEG ESG Controversies Score,Fiscal year,FY2015-2025,319,66.081,37.881,0.15,-0.011
+A. LSEG scores,LSEG ESG Combined Score,Fiscal year,FY2015-2025,319,53.438,13.437,0.43,0.448
+A. LSEG scores,No controversies found (share of company-years),Fiscal year,FY2015-2025,319,0.461,0.499,-0.13,-0.125
+B. Board details,Board size (directors),Year-end,2018-2025,266,10.763,1.702,0.316,0.354
+B. Board details,Independent directors (%),Year-end,2018-2025,266,83.764,9.006,0.426,0.311
+B. Board details,CEO also chair (share),Year-end,2018-2025,266,0.327,0.47,0.429,0.645
+C. Other characteristics,"Price-to-book, year-end",Year-end,2018-2025,269,1.663,2.15,0.1,0.376
+C. Other characteristics,"Dividend yield (%), year-end",Year-end,2018-2025,257,4.275,3.774,0.3,0.288
+C. Other characteristics,Scope 1 carbon intensity (t CO2e per $m revenue),Fiscal year,FY2017-2025,271,403.695,369.457,0.574,0.528
+E. Daily data,Company total return (% a day),Daily,Sep 2020-Oct 2026,50197,0.145,2.551,0.004,0.01
+E. Daily data,XLE total return (% a day),Daily,Sep 2020-Oct 2026,1549,0.119,1.745,0.023,
+E. Daily data,3-month Treasury bill yield (% a year),Daily,Sep 2020-Oct 2026,1541,3.195,2.052,1.0,
+G. Funds,XLE total return (% a month),Monthly,Jan 2019-Oct 2026,94,1.759,9.402,-0.103,
+G. Funds,XOP total return (% a month),Monthly,Jan 2019-Oct 2026,94,1.71,13.036,-0.187,
+G. Funds,IXC total return (% a month),Monthly,Jan 2019-Oct 2026,94,1.521,8.075,-0.066,

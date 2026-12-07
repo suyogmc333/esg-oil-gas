@@ -1,0 +1,29 @@
+score,comparison,mean,lo,hi,p_newey_west,p_shuffle,months,holm_p
+ESG,Smaller companies: High - Low,14.6,-6.4,35.7,0.173,0.056,94,
+ESG,Larger companies: High - Low,-9.4,-18.2,-0.6,0.036,0.01,94,
+ESG,Difference: smaller spread - larger spread (primary),24.1,-0.3,48.4,0.053,0.003,94,0.21
+ESG,Small/High - all small,6.9,-3.7,17.6,0.2,,94,
+ESG,Large/High - all large,-4.7,-9.2,-0.2,0.039,,94,
+ESG,Small/Low - all small,-7.7,-18.1,2.8,0.15,,94,
+ESG,Large/Low - all large,4.7,0.4,9.0,0.033,,94,
+E,Smaller companies: High - Low,11.6,-7.8,31.1,0.24,0.126,94,
+E,Larger companies: High - Low,-7.3,-16.1,1.5,0.103,0.043,94,
+E,Difference: smaller spread - larger spread (primary),18.9,-1.3,39.2,0.067,0.025,94,0.21
+E,Small/High - all small,5.5,-4.3,15.3,0.272,,94,
+E,Large/High - all large,-3.7,-8.1,0.8,0.108,,94,
+E,Small/Low - all small,-6.1,-15.7,3.5,0.211,,94,
+E,Large/Low - all large,3.6,-0.7,8.0,0.099,,94,
+S,Smaller companies: High - Low,5.0,-5.7,15.7,0.359,0.541,94,
+S,Larger companies: High - Low,-0.8,-9.2,7.6,0.846,0.82,94,
+S,Difference: smaller spread - larger spread (primary),5.8,-8.6,20.3,0.429,0.513,94,0.86
+S,Small/High - all small,2.3,-3.1,7.7,0.41,,94,
+S,Large/High - all large,-0.5,-4.7,3.7,0.819,,94,
+S,Small/Low - all small,-2.7,-8.0,2.5,0.312,,94,
+S,Large/Low - all large,0.3,-3.8,4.5,0.873,,94,
+G,Smaller companies: High - Low,-5.1,-21.8,11.6,0.547,0.53,94,
+G,Larger companies: High - Low,-6.4,-14.3,1.5,0.114,0.091,94,
+G,Difference: smaller spread - larger spread (primary),1.3,-16.7,19.2,0.891,0.91,94,0.89
+G,Small/High - all small,-2.8,-11.2,5.6,0.515,,94,
+G,Large/High - all large,-3.4,-7.3,0.6,0.097,,94,
+G,Small/Low - all small,2.3,-6.0,10.6,0.58,,94,
+G,Large/Low - all large,3.0,-0.9,7.0,0.133,,94,

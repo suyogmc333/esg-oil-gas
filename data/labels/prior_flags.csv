@@ -1,0 +1,69 @@
+event_id,firm,prior_coverage
+2,Antero Resources,0
+11,BP,0
+13,BP,0
+18,BP,0
+22,Cenovus Energy,0
+25,Chevron,1
+27,Chevron,0
+30,Chevron,0
+37,Chevron,0
+38,ConocoPhillips,0
+39,ConocoPhillips,0
+50,Devon Energy,1
+56,EOG Resources,0
+65,EQT,0
+69,EQT,0
+72,Ecopetrol,0
+73,Ecopetrol,1
+75,Ecopetrol,0
+76,Ecopetrol,1
+77,Ecopetrol,1
+78,Ecopetrol,1
+80,Ecopetrol,1
+82,Eni,1
+83,Eni,0
+86,Eni,0
+89,Eni,1
+93,Equinor,0
+94,Equinor,0
+95,Equinor,0
+97,Equinor,1
+100,Equinor,0
+103,Exxon Mobil,0
+109,Exxon Mobil,0
+110,Exxon Mobil,0
+112,Exxon Mobil,0
+114,Exxon Mobil,0
+115,Exxon Mobil,1
+116,HF Sinclair,0
+124,Imperial Oil,0
+125,Imperial Oil,0
+127,Imperial Oil,0
+131,Marathon Petroleum,0
+132,Marathon Petroleum,0
+136,Marathon Petroleum,0
+151,PBF Energy,0
+152,PBF Energy,0
+153,PBF Energy,0
+155,PBF Energy,0
+163,Petrobras,0
+164,Petrobras,1
+172,Phillips 66,0
+177,Phillips 66,0
+179,Phillips 66,0
+181,Phillips 66,1
+184,Shell,0
+189,Shell,0
+192,Shell,1
+194,Shell,0
+196,Suncor Energy,0
+197,Suncor Energy,1
+198,Suncor Energy,0
+210,TotalEnergies,1
+215,Valero,0
+216,Valero,0
+217,Valero,1
+218,Valero,0
+228,Woodside,0
+229,Woodside,1

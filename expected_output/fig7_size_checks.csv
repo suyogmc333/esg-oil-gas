@@ -1,0 +1,13 @@
+check,group,mean,lo,hi
+Full period,Smaller,14.6,-6.4,35.7
+Full period,Larger,-9.4,-18.2,-0.6
+Full period,Difference,24.1,-0.3,48.4
+From Sep 2020 (post-launch scores),Smaller,1.6,-12.3,15.4
+From Sep 2020 (post-launch scores),Larger,-7.4,-16.6,1.9
+From Sep 2020 (post-launch scores),Difference,8.9,-6.6,24.5
+Without Antero Resources,Smaller,3.6,-9.6,16.9
+Without Antero Resources,Larger,-8.2,-17.1,0.8
+Without Antero Resources,Difference,11.8,-4.6,28.1
+Without April 2020,Smaller,4.9,-7.2,16.9
+Without April 2020,Larger,-7.2,-15.8,1.5
+Without April 2020,Difference,12.0,-2.8,26.9

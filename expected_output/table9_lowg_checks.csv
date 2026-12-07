@@ -1,0 +1,10 @@
+part,check,full,lo,hi,from_2022,months,firms_per_month,avg_r2
+A. Fama-MacBeth,Governance only (no other traits),9.1,2.0,16.1,12.7,93.0,29-32,0.04
+A. Fama-MacBeth,+ company size,6.9,0.7,13.2,12.3,93.0,29-32,0.12
+A. Fama-MacBeth,"+ size, debt and valuation",5.9,-1.0,12.9,9.7,93.0,29-32,0.21
+A. Fama-MacBeth,"+ size, debt, valuation, refining share and business type",6.1,-2.8,15.0,6.0,93.0,29-32,0.39
+A. Fama-MacBeth,"+ all of the above, plus non-US and state-controlled",5.0,-6.5,16.5,1.4,93.0,29-32,0.46
+B. Removing companies,Without Latin American state-controlled companies,9.0,0.6,17.5,9.4,93.0,,
+B. Removing companies,Without refiners,9.5,0.6,18.5,10.4,93.0,,
+B. Removing companies,Without both groups,9.6,-2.4,21.7,4.8,93.0,,
+B. Removing companies,Leaving out any one company,7.8 to 10.1,,,,,,

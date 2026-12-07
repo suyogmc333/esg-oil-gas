@@ -1,0 +1,6 @@
+estimate,lo,hi,shuffle_p,r2,events,companies,downgrades,upgrades,test
+1.7,-3.1,6.5,0.6,0.08,242,32,71,171,ESG: all events
+-0.5,-5.7,4.8,0.89,0.11,255,32,88,167,E: all events
+-5.7,-12.5,1.0,0.08,0.09,238,32,90,148,S: all events
+3.9,-0.8,8.6,0.24,0.08,227,32,101,126,G: all events
+2.7,-2.0,7.3,0.39,0.09,192,32,65,127,ESG: after the Bloomberg launch only

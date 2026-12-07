@@ -1,0 +1,6 @@
+version,strategy_return,comparator_return,difference,lo,hi,shuffle_p
+"Score, all firms",17.1,13.9,1.1,-3.6,5.8,0.69
+"Score, firms outside the original sample",10.0,9.4,-1.4,-8.0,5.1,0.72
+"Score, all firms, bankrupt shares set to zero",15.8,13.9,0.1,-5.3,5.4,0.99
+"Free cash flow yield only, all firms",14.0,13.9,-1.3,-6.4,3.9,0.65
+"Free cash flow yield only, firms outside the original sample",6.6,9.4,-4.1,-10.9,2.7,0.31

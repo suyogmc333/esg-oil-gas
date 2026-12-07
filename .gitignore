@@ -1,0 +1,9 @@
+data/raw/*
+!data/raw/.gitkeep
+data/clean/
+output/*
+!output/README.txt
+!output/.gitkeep
+__pycache__/
+*.pkl
+.DS_Store

@@ -1,0 +1,13 @@
+strategy,end_value,annual_return_pct,comparator,difference,lo,hi,turnover_one_way_month,shuffle_p
+Refining-heavy half,5.36,23.9,"same companies, no screen",-1.4,-10.3,7.6,,
+Refining-light half,4.62,21.6,"same companies, no screen",1.2,-7.3,9.7,,
+Refining timing (6-month crack spread rule),5.54,24.4,"same companies, no screen",2.6,-6.1,11.2,0.25,
+Cheaper half on EV/EBITDA within business type,4.77,22.1,type-matched comparator,-1.3,-5.8,3.3,,
+Adding E to the valuation rule,4.61,21.5,valuation only,-0.7,-3.9,2.5,,0.75
+Adding S to the valuation rule,5.18,23.4,valuation only,1.7,-3.0,6.5,,0.4
+Adding G to the valuation rule,4.96,22.7,valuation only,1.6,-3.6,6.8,,0.49
+"Refining-heavy minus light, before costs, 2019-2021",,,,-23.7,-60.5,13.2,,0.01
+"Refining-heavy minus light, before costs, 2022-Oct 2026",,,,10.5,-2.2,23.3,,0.007
+"Refining-heavy minus light, before costs, Full period",,,,-2.6,-20.1,15.0,,0.532
+"High-ESG vs same companies, after refining spread and XLE",,,,-2.4,-6.8,2.1,,
+"Low-G vs same companies, after refining spread and XLE",,,,4.6,1.2,8.0,,
